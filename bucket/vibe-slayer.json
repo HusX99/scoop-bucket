@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0-alpha.1",
+  "description": "Anti-vibe-RE CLI: ring-backed AEAD vaults, sealed web/3D servers, and blind leak tracing",
+  "homepage": "https://github.com/HusX99/vibe-slayer",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/HusX99/vibe-slayer/releases/download/v2.0.0-alpha.1/vibe-slayer-v2.0.0-alpha.1-x86_64-pc-windows-msvc.zip",
+      "hash": "5107dafbc8bbd6e8d73fb0c9a08ad3051fbaa230b05d276aed7b6e39a8355e14",
+      "extract_dir": "vibe-slayer-v2.0.0-alpha.1-x86_64-pc-windows-msvc"
+    }
+  },
+  "bin": [
+    "vibe-slayer.exe"
+  ],
+  "checkver": {
+    "github": "https://github.com/HusX99/vibe-slayer"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/HusX99/vibe-slayer/releases/download/v$version/vibe-slayer-v$version-x86_64-pc-windows-msvc.zip",
+        "extract_dir": "vibe-slayer-v$version-x86_64-pc-windows-msvc"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}
